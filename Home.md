@@ -39,11 +39,10 @@ Data Model
 Actions
 * openSignalAccount(sigAcct, deposit)
 * closeSignalAccount(sigAcct) // deposit is returned
-* <per account>
+* Per Account
   * setPosition(sigAcct, propId, weight)
   * getPosition(sigAcct, propId)
   * clearPosition(sigAcct, propId)
-  * getMappedPositions(sigAcct)
 
 Events
 * SignalAccountOpened(sigAcct, deposit)
@@ -63,13 +62,13 @@ The first time a browser visits the site, it will construct the current state of
   * string text : complete proposition text
   * address proposer : ethereum address used to submit the proposition
   * uint256 deposit : qty. of ether deposited
-  * mapping acct -> weight
+  * Dictionary acct, weight
   * uint256 negSignal[Nintervals] // histogram
   * uint256 posSignal[Nintervals] // histogram
 
 ### User Interface
 
-* <WIRE FRAMES GO HERE>
+* WIRE FRAMES GO HERE
 
 ### User Interfaces
 * Submit a proposal
