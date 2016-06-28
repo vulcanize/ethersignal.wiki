@@ -7,12 +7,12 @@ Summary: Phase 1 Will enable the submission of propositions which can then be ef
 ## Contracts
 ### Contract: Proposition
 Data Model<br>
-Propositions
-* string title : short summary of the proposition
-* string text : complete proposition text
-* bool active : true if proposition is still active
-* address proposer : ethereum address used to submit the proposition
-* uint256 deposit : qty. of ether deposited
+* Propositions
+** string title : short summary of the proposition
+** string text : complete proposition text
+** bool active : true if proposition is still active
+** address proposer : ethereum address used to submit the proposition
+** uint256 deposit : qty. of ether deposited
 
 Actions
 * submitProposition(title, text, deposit)
@@ -31,17 +31,17 @@ Upgrade Path
 ### Contract: Signal
 Data Model
 * SignalAccounts
-* account sigAcct
-* mapping propId -> weight (where weight is between -10 and 10)
+** account sigAcct
+** mapping propId -> weight (where weight is between -10 and 10)
 
 Actions
 * openSignalAccount(sigAcct, deposit)
 * closeSignalAccount(sigAcct) // deposit is returned
 * <per account>
-* setPosition(sigAcct, propId, weight) (weight of 0 means explicitly tracking)
-* getPosition(sigAcct, propId)
-* clearPosition(sigAcct, propId)
-* getMappedPositions(sigAcct)
+** setPosition(sigAcct, propId, weight) (weight of 0 means explicitly tracking)
+** getPosition(sigAcct, propId)
+** clearPosition(sigAcct, propId)
+** getMappedPositions(sigAcct)
 
 Events
 * SignalAccountOpened(sigAcct, deposit)
@@ -56,15 +56,15 @@ Upgrade Path
 The first time a browser visits the site, it will construct the current state of all propositions and signals via interfacing with an ethereum node instance. Once the initial state is reproduced updates will be received via events. The browser local state data model used by the User Interface will be a JOIN of the data available in the Propositions contract and the Signal contract as defined below (in the Data Model subsection). Note the negative and positive signal histograms are tracked separately rather than interfering with each other. Otherwise equal positive and negative sentiment would look like no interest.
 
 ### Data Model
-Propositions
-* string title : short summary of the proposition
-* string text : complete proposition text
-* address proposer : ethereum address used to submit the proposition
-* uint256 deposit : qty. of ether deposited
-* mapping acct -> weight
-* mapping acct -> balance
-* uint256 negSignal[Nintervals] // histogram
-* uint256 posSignal[Nintervals] // histogram
+* Propositions
+** string title : short summary of the proposition
+** string text : complete proposition text
+** address proposer : ethereum address used to submit the proposition
+** uint256 deposit : qty. of ether deposited
+** mapping acct -> weight
+** mapping acct -> balance
+** uint256 negSignal[Nintervals] // histogram
+** uint256 posSignal[Nintervals] // histogram
 
 ### User Interface
 
