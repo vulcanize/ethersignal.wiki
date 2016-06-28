@@ -38,7 +38,7 @@ Actions
 * openSignalAccount(sigAcct, deposit)
 * closeSignalAccount(sigAcct) // deposit is returned
 * <per account>
-  * setPosition(sigAcct, propId, weight) (weight of 0 means explicitly tracking)
+  * setPosition(sigAcct, propId, weight)
   * getPosition(sigAcct, propId)
   * clearPosition(sigAcct, propId)
   * getMappedPositions(sigAcct)
