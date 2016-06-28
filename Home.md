@@ -32,7 +32,9 @@ Upgrade Path
 Data Model
 * SignalAccounts
   * account sigAcct
-  * mapping propId -> weight (where weight is between -10 and 10) // ADS: likely need iterable mapping
+  * mapping uint -> propId
+  * uint numPropositions
+  * mapping propId -> weight (where weight is between -10 and 10)
 
 Actions
 * openSignalAccount(sigAcct, deposit)
@@ -62,7 +64,6 @@ The first time a browser visits the site, it will construct the current state of
   * address proposer : ethereum address used to submit the proposition
   * uint256 deposit : qty. of ether deposited
   * mapping acct -> weight
-  * mapping acct -> balance
   * uint256 negSignal[Nintervals] // histogram
   * uint256 posSignal[Nintervals] // histogram
 
