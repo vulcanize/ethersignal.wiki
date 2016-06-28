@@ -27,6 +27,7 @@ Events
 
 Upgrade Path
 * A new version of the proposition contract will upon instantiation, in its constructor, call this version of the proposition contract in order to migrate all necessary data in an auditable way.
+
 ### Contract: Signal
 Data Model
 * SignalAccounts
