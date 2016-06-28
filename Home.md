@@ -73,10 +73,10 @@ The first time a browser visits the site, it will construct the current state of
 ### User Interfaces
 * Submit a proposal
 * List proposals (can sort by age of proposal and/or show only proposals where (you have an active position or are tracking))
-* Show voting stats (signal) and meta-data (age of proposal)
-* Add a position
-* Withdraw a position
-* Update position (withdraw then add)
+  * Show voting stats (signal) and meta-data (age of proposal)
+  * Add a position
+  * Withdraw a position
+  * Update position (withdraw then add)
 
 Issues
 * <comment here>
