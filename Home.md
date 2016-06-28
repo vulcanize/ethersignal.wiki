@@ -32,7 +32,7 @@ Upgrade Path
 Data Model
 * SignalAccounts
   * account sigAcct
-  * mapping propId -> weight (where weight is between -10 and 10)
+  * mapping propId -> weight (where weight is between -10 and 10) // ADS: likely need iterable mapping
 
 Actions
 * openSignalAccount(sigAcct, deposit)
