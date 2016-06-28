@@ -2,11 +2,11 @@
 Target Proof-of-Concept Date: 2016/07/02<br>
 Target Deployment Date: 2016/07/09<br>
 
-Summary: Phase 1 Will enable the submission of propositions which can then be efficiently explored and signalled upon. Signals can be negative or positive. Ethereum account holders will be able to create signalling accounts which can then hold positions against propositions creating a signal level proportional to the account balance. Anyone can then browse the current state of propositions and their respective signal levels over time. Ethereum users who have associated an account with the Signal contract will be able to see a short-list of just the propositions they are tracking and/or holding an active position in or browse the entire active list sorted by date or magnitude of signal (positive signal + |negative signal|).
+Summary: Phase 1 Will enable the submission of propositions which can then be efficiently explored and signaled upon. Signals can be negative or positive. Ethereum account holders will be able to create signaling accounts which can then hold positions against propositions creating a signal level proportional to the account balance. Anyone can then browse the current state of propositions and their respective signal levels over time. Ethereum users who have associated an account with the Signal contract will be able to see a short-list of just the propositions they are tracking and/or holding an active position in or browse the entire active list sorted by date or magnitude of signal (positive signal + |negative signal|).
 
 ## Contracts
 ### Contract: Proposition
-Data Model<br>
+Data Model
 * Propositions
   * string title : short summary of the proposition
   * string text : complete proposition text
@@ -30,19 +30,12 @@ Upgrade Path
 
 ### Contract: Signal
 Data Model
-* SignalAccounts
-  * account sigAcct
-  * mapping uint -> propId
-  * uint numPropositions
-  * mapping propId -> weight (where weight is between -10 and 10)
+* mapping account -> deposit
 
 Actions
 * openSignalAccount(sigAcct, deposit)
 * closeSignalAccount(sigAcct) // deposit is returned
-* Per Account
-  * setPosition(sigAcct, propId, weight)
-  * getPosition(sigAcct, propId)
-  * clearPosition(sigAcct, propId)
+* setPosition(sigAcct, propId, weight)
 
 Events
 * SignalAccountOpened(sigAcct, deposit)
